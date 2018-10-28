@@ -23,3 +23,4 @@ To launch RVIZ, simply run `rosrun rviz rviz`
 
 
 In the RVIZ menu you can add objects from the launched packages such as the zed camera odom or the pointcloud information.
+![](https://i.imgur.com/ZwzQF9r.png)
